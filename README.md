@@ -27,7 +27,7 @@ Foram automatizados os seguintes cenários:
 ## Como Executar o Projeto?
 
 1.  **Clone o repositório:**
-    `git clone https://github.com/seu-usuario/automacao-testes-saucedemo.git`
+    `git clone https://github.com/JottaP95/primeira-automacao-QA-selenium.git`
 
 2.  **Instale as dependências:**
     `pip install selenium`
@@ -35,3 +35,4 @@ Foram automatizados os seguintes cenários:
 3.  **Execute um dos arquivos de teste:**
 
     `python nome_do_arquivo_correspondente.py`
+
