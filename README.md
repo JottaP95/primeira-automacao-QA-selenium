@@ -6,7 +6,7 @@ O objetivo deste projeto é demonstrar minhas habilidades básicas em automaçã
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **Linguagem:** Python
 * **Automação:** Selenium
@@ -14,17 +14,17 @@ O objetivo deste projeto é demonstrar minhas habilidades básicas em automaçã
 
 ---
 
-## 🧪 Casos de Teste Automatizados
+## Casos de Teste Automatizados
 
 Foram automatizados os seguintes cenários:
 
-* **CT01:** Login com credenciais válidas e verificação de sucesso.
-* **CT02:** Tentativa de login com senha inválida e verificação da mensagem de erro.
-* **CT03:** Adicionar um produto ao carrinho e verificar se o item está presente no carrinho.
+* **01logintest:** Login com credenciais válidas e verificação de sucesso.
+* **02invalidlogintest:** Tentativa de login com senha inválida e verificação da mensagem de erro.
+* **03login_addcart:** Adicionar um produto ao carrinho e verificar se o item está presente no carrinho.
 
 ---
 
-## ⚙️ Como Executar o Projeto
+## Como Executar o Projeto?
 
 1.  **Clone o repositório:**
     `git clone https://github.com/seu-usuario/automacao-testes-saucedemo.git`
@@ -33,4 +33,5 @@ Foram automatizados os seguintes cenários:
     `pip install selenium`
 
 3.  **Execute um dos arquivos de teste:**
-    `python nome_do_seu_arquivo_de_teste.py`
+
+    `python nome_do_arquivo_correspondente.py`
